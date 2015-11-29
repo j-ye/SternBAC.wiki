@@ -17,8 +17,8 @@ _Time & Location_: Saturdays, 1PM - 3PM @ Stern School of Business, 40 West 4th 
 
 **How do I join your mailing list?**
 
-Head over to [bit.ly/BACemail](bit.ly/BACemail) to sign up.
+Head over to bit.ly/BACemail to sign up.
 
-**Interested in working with us?**
+## Interested in working with us?
 
 If you are interested in speaking at one of our events, or would like to advertise internship and job opportunities to our members, please email analytic@stern.nyu.edu
