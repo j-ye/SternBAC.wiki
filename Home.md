@@ -1,0 +1,20 @@
+### Welcome to the SternBAC wiki!
+
+## FAQ
+
+**When and Where do you meet?**
+
+We have two types of events:
+
+- Every Thursday, we bring in professionals from different industry groups such as tech, consulting, finance, marketing to speak about analytics in their respective fields. Join our mailing list to receive newsletters about our weekly events and internship opportunities.
+
+_Time & Location_: Thursdays, 12:30PM - 1:45PM @ Stern School of Business, 40 West 4th Street, UC-04.
+
+- Every Saturday, we have student-run technical workshops in R, Python, Data Mining, Machine Learning, Excel, VBA, etc. Check out our Code section for past workshop material. Follow our [Facebook](facebook.com/SternBAC) page for upcoming workshops and any location changes.
+
+_Time & Location_: Saturdays, 1PM - 3PM @ Stern School of Business, 40 West 4th Street, T-201.
+
+
+**How do I join your mailing list?**
+
+Head over to bit.ly/BACemail to sign up.
