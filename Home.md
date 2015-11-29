@@ -3,6 +3,8 @@
 ## Our Mission
 Stern Business Analytics Club is an undergrad student-run organization at NYU Stern School of Business. We are skill-focused, in that our goal is to introduce students to data analytics in different industries, and provide resources to gain relevant technical skills.
 
+Our events are free and open to the NYU community -- students, faculties, professors. If you are not affiliated with NYU but would like to get involved, please send us a note at analytic@stern.nyu.edu
+
 ## FAQ
 
 **When and Where do you meet?**
