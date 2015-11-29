@@ -1,5 +1,8 @@
 ### Welcome to the SternBAC wiki!
 
+## Our Mission
+Stern Business Analytics Club is an undergrad student-run organization at NYU Stern School of Business. We are skill-focused, in that our goal is to introduce students to data analytics in different industries, and provide resources to gain relevant technical skills.
+
 ## FAQ
 
 **When and Where do you meet?**
