@@ -10,14 +10,14 @@ We have two types of events:
 
 _Time & Location_: Thursdays, 12:30PM - 1:45PM @ Stern School of Business, 40 West 4th Street, UC-04.
 
-- Every Saturday, we have student-run technical workshops in R, Python, Data Mining, Machine Learning, Excel, VBA, etc. Check out our Code section for past workshop material. Follow our [Facebook](facebook.com/SternBAC) page for upcoming workshops and any location changes.
+- Every Saturday, we have student-run technical workshops in R, Python, Data Mining, Machine Learning, Excel, VBA, etc. Check out our Code section for past workshop material. Follow our [Facebook](www.facebook.com/SternBAC) page for upcoming workshops and any location changes.
 
 _Time & Location_: Saturdays, 1PM - 3PM @ Stern School of Business, 40 West 4th Street, T-201.
 
 
 **How do I join your mailing list?**
 
-Head over to [bit.ly/BACemail](bit.ly/BACemail) to sign up.
+Head over to <bit.ly/BACemail> to sign up.
 
 **Interested in working with us?**
 
